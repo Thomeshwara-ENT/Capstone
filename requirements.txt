@@ -1,0 +1,6 @@
+pyyaml
+requests
+jsonschema
+# Optional / future:
+# openai
+# anthropic
